@@ -13,7 +13,8 @@ I created a C program using the `getpid()` and `getppid()` functions to retrieve
 ### Source Code
 
 <div align='center'>
-<img src='/Linux_Process_Management/Process_Identity/Screen_shots/1.png' alt='source code'/>
+<img src='/week2/Linux_Process_Management/Process_Identity/Screen_shots/1.png' alt='source code'/>
+
 
 **Figure :- Source code**
 </div>
@@ -35,7 +36,9 @@ I compiled the C source code using GCC.
 gcc source_code.c -o dhiru
 ```
 <div align='center'>
-<img src='/Linux_Process_Management/Process_Identity/Screen_shots/2.png'>
+
+<img src='/week2/Linux_Process_Management/Process_Identity/Screen_shots/2.png'>
+
 
 **Figure :- Compiling for making execution**
 </div>
@@ -50,7 +53,9 @@ I executed the program in the background using `&`.
 ./dhiru &
 ```
 <div align='center'>
-<img src='/Linux_Process_Management/Process_Identity/Screen_shots/3.png'>
+
+<img src='/week2/Linux_Process_Management/Process_Identity/Screen_shots/3.png'>
+
 
 **Figure :-executation of file in the background**
 </div>
@@ -88,8 +93,9 @@ ps -p 84838 -o pid,ppid,cmd
 ```
 
 <div align='center'>
-<img src='/Linux_Process_Management/Process_Identity/Screen_shots/4.png'>
-</div>
+
+<img src='/week2/Linux_Process_Management/Process_Identity/Screen_shots/4.png'>
+
 
 ### Command Explanation
 
@@ -110,6 +116,8 @@ This confirms that the program successfully retrieved its process identity using
 
 ## Conclusion
 
-In this practical, I learned how to retrieve the PID and PPID of a process using C programming and verify the information using Linux process-monitoring commands.
+
+In this practical task, I learned how to retrieve the PID and PPID of a process using C programming and verify the information using Linux process-monitoring commands.
+
 
 This knowledge is important for understanding process hierarchy, monitoring running applications, troubleshooting Linux systems, and analyzing process behavior during cybersecurity investigations.
