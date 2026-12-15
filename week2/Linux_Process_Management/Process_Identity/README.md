@@ -96,6 +96,7 @@ ps -p 84838 -o pid,ppid,cmd
 
 <img src='/week2/Linux_Process_Management/Process_Identity/Screen_shots/4.png'>
 
+</div>
 
 ### Command Explanation
 
