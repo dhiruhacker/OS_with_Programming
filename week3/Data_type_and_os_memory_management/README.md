@@ -33,7 +33,7 @@ Use `sizeof()` to find out how much memory each data type uses on my system and 
 ### 2.2 Source Code
 
 <div align = 'center'>
-<img src="/Data_type_and_os_memory_management/screen_shot/lab1.png" >
+<img src="./screen_shot/lab1.png" >
 <p>Figure 1:- Source code of printing data type size </p>
 
 </div>
@@ -47,7 +47,7 @@ Use `sizeof()` to find out how much memory each data type uses on my system and 
 
 ### 2.4 Compilation and Execution
 <div align="center">
-<img src="/Data_type_and_os_memory_management/screen_shot/lab_out.png" >
+<img src="./screen_shot/lab_out.png" >
 <p>Figure 2:- Output of Data Type and its Sizes </p>
 </div>
 
@@ -70,7 +70,7 @@ Observe where different kinds of variables live in a process's address space, ch
 
 ### 3.3 Source Code
 <div align="center">
-<img src="/Data_type_and_os_memory_management/screen_shot/lab2.png" alt='lab2.c' >
+<img src="./screen_shot/lab2.png" alt='lab2.c' >
 <p>Figure 3:- Source code of Memory segment address </p>
 
 </div>
@@ -89,7 +89,7 @@ Observe where different kinds of variables live in a process's address space, ch
 
 ### 3.5 Compilation and Execution
 <div align="center">
-<img src="/Data_type_and_os_memory_management/screen_shot/lab2_out.png" alt="lab2_out" >
+<img src="./screen_shot/lab2_out.png" alt="lab2_out" >
 <p>Figure 4:- Output of Variable address Mapping </p>
 </div>
 
@@ -120,7 +120,7 @@ Show that a pointer and the data it points to are stored in two different places
 ### 4.2 Source Code
 
 <div align="center">
-<img src="/Data_type_and_os_memory_management/screen_shot/lab3.png" alt='lab3' >
+<img src="./screen_shot/lab3.png" alt='lab3' >
 <p>Figure 5:- Source code of Pointer program </p> </div>
 
 
@@ -136,7 +136,7 @@ Show that a pointer and the data it points to are stored in two different places
 
 ### 4.4 Compilation and Execution
 <div align="center">
-<img src="/Data_type_and_os_memory_management/screen_shot/lab3_out.png" alt='lab3_out' >
+<img src="./screen_shot/lab3_out.png" alt='lab3_out' >
 <p>Figure 5:- Source code of Pointer program </p> </div>
 
 
